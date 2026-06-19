@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>諾貝爾生物醫學獎｜臺北市麗山高中林獻升老師</title>
+  <style>
+    :root {
+      --ink: #172033;
+      --muted: #657184;
+      --paper: #fffdf8;
+      --surface: rgba(255, 255, 255, 0.88);
+      --line: rgba(31, 42, 68, 0.14);
+      --navy: #1b365d;
+      --teal: #0f766e;
+      --gold: #c8922b;
+      --crimson: #a5383b;
+      --moss: #556b2f;
+      --violet: #5b4b8a;
+      --shadow: 0 22px 60px rgba(23, 32, 51, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", Arial, sans-serif;
+      line-height: 1.75;
+      background:
+        radial-gradient(circle at 16% 14%, rgba(200, 146, 43, 0.18), transparent 28%),
+        radial-gradient(circle at 88% 18%, rgba(15, 118, 110, 0.18), transparent 26%),
+        linear-gradient(135deg, rgba(27, 54, 93, 0.08), transparent 34%),
+        #f5f0e8;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background-image:
+        linear-gradient(rgba(27, 54, 93, 0.055) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(27, 54, 93, 0.055) 1px, transparent 1px);
+      background-size: 42px 42px;
+      mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.72), transparent 86%);
+    }
+
+    body::after {
+      content: "";
+      position: fixed;
+      inset: auto -20vw -32vh auto;
+      width: 62vw;
+      height: 62vw;
+      z-index: -1;
+      background:
+        conic-gradient(from 120deg, rgba(15, 118, 110, 0.16), rgba(200, 146, 43, 0.18), rgba(165, 56, 59, 0.13), rgba(91, 75, 138, 0.13), rgba(15, 118, 110, 0.16));
+      border-radius: 50%;
+      filter: blur(18px);
+      opacity: 0.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .shell {
+      width: min(1180px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+      background: rgba(255, 253, 248, 0.82);
+      backdrop-filter: blur(18px);
+    }
+
+    .nav {
+      min-height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.25;
+      color: var(--navy);
+      font-weight: 900;
+    }
+
+    .brand small {
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 8px;
+      font-size: 0.92rem;
+      font-weight: 800;
+    }
+
+    .nav-links a {
+      padding: 8px 11px;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      color: #39465a;
+    }
+
+    .nav-links a:hover {
+      border-color: rgba(15, 118, 110, 0.25);
+      background: rgba(255, 255, 255, 0.72);
+      color: var(--teal);
+    }
+
+    header {
+      padding: clamp(34px, 7vw, 76px) 0 28px;
+    }
+
+    .hero {
+      min-height: calc(100vh - 96px);
+      display: grid;
+      grid-template-columns: minmax(0, 1.02fr) minmax(330px, 0.98fr);
+      align-items: center;
+      gap: clamp(28px, 5vw, 56px);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      width: fit-content;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 12px;
+      border: 1px solid rgba(200, 146, 43, 0.35);
+      border-radius: 999px;
+      background: rgba(255, 253, 248, 0.76);
+      color: #7a5718;
+      font-size: 0.92rem;
+      font-weight: 900;
+    }
+
+    h1 {
+      margin: 20px 0 14px;
+      color: var(--navy);
+      font-size: clamp(3rem, 8vw, 7.1rem);
+      line-height: 0.98;
+      letter-spacing: 0;
+    }
+
+    .producer {
+      margin: 0;
+      color: #374151;
+      font-size: clamp(1.08rem, 2vw, 1.42rem);
+      font-weight: 850;
+    }
+
+    .intro {
+      max-width: 760px;
+      margin: 22px 0 0;
+      color: #475569;
+      font-size: 1.08rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 16px;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      font-weight: 900;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+    }
+
+    .button.primary {
+      color: white;
+      background: var(--navy);
+      box-shadow: 0 14px 30px rgba(27, 54, 93, 0.24);
+    }
+
+    .button.secondary {
+      color: var(--teal);
+      border-color: rgba(15, 118, 110, 0.28);
+      background: rgba(255, 255, 255, 0.72);
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-visual {
+      position: relative;
+      padding: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      border-radius: 8px;
+      background:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(255, 253, 248, 0.72)),
+        linear-gradient(160deg, rgba(27, 54, 93, 0.12), rgba(15, 118, 110, 0.08));
+      box-shadow: var(--shadow);
+    }
+
+    .hero-visual::before {
+      content: "";
+      position: absolute;
+      inset: 18px;
+      border: 1px solid rgba(200, 146, 43, 0.3);
+      border-radius: 8px;
+      transform: rotate(-2.2deg);
+      z-index: -1;
+      background: rgba(255, 255, 255, 0.5);
+    }
+
+    .nobel-photo {
+      overflow: hidden;
+      border-radius: 8px;
+      background: #10243f;
+    }
+
+    .nobel-photo img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+    }
+
+    .hero-caption {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .stat {
+      min-height: 92px;
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.78);
+    }
+
+    .stat b {
+      display: block;
+      color: var(--crimson);
+      font-size: 1.65rem;
+      line-height: 1.1;
+    }
+
+    .stat span {
+      color: var(--muted);
+      font-size: 0.86rem;
+      font-weight: 750;
+    }
+
+    main {
+      padding: 0 0 70px;
+    }
+
+    section {
+      margin-top: 38px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      margin: 0;
+      color: var(--navy);
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      line-height: 1.15;
+      letter-spacing: 0;
+    }
+
+    .section-head p {
+      max-width: 520px;
+      margin: 0;
+      color: var(--muted);
+      font-weight: 650;
+    }
+
+    .year-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .year-card {
+      position: relative;
+      overflow: hidden;
+      min-height: 270px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 22px;
+      border: 1px solid rgba(255, 255, 255, 0.72);
+      border-radius: 8px;
+      background: var(--surface);
+      box-shadow: 0 14px 36px rgba(23, 32, 51, 0.1);
+    }
+
+    .year-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 7px;
+      background: var(--accent);
+    }
+
+    .year-card h3 {
+      margin: 0 0 6px;
+      color: var(--accent);
+      font-size: 2.45rem;
+      line-height: 1;
+    }
+
+    .year-card h4 {
+      margin: 0;
+      color: var(--ink);
+      font-size: 1.22rem;
+      line-height: 1.35;
+    }
+
+    .year-card p {
+      margin: 14px 0 0;
+      color: #536070;
+      font-weight: 620;
+    }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .mini-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 38px;
+      padding: 8px 12px;
+      border: 1px solid rgba(23, 32, 51, 0.14);
+      border-radius: 8px;
+      background: white;
+      color: #233049;
+      font-size: 0.92rem;
+      font-weight: 850;
+    }
+
+    .mini-link.featured {
+      color: white;
+      border-color: var(--accent);
+      background: var(--accent);
+    }
+
+    .resource-panel .mini-link.featured {
+      color: white;
+      border-color: var(--navy);
+      background: var(--navy);
+    }
+
+    .resource-panel {
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.74);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.86);
+      box-shadow: var(--shadow);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    th,
+    td {
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: middle;
+    }
+
+    th {
+      color: var(--navy);
+      background: rgba(236, 231, 222, 0.65);
+      font-size: 0.95rem;
+      font-weight: 950;
+    }
+
+    td {
+      color: #374151;
+      font-weight: 650;
+    }
+
+    tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .year-tag {
+      display: inline-flex;
+      min-width: 58px;
+      justify-content: center;
+      padding: 4px 9px;
+      border-radius: 999px;
+      color: white;
+      background: var(--navy);
+      font-weight: 950;
+    }
+
+    footer {
+      padding: 28px 0 44px;
+      color: #566274;
+      text-align: center;
+      font-weight: 700;
+    }
+
+    @media (max-width: 940px) {
+      .nav {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 14px 0;
+      }
+
+      .nav-links {
+        justify-content: flex-start;
+      }
+
+      .hero {
+        min-height: auto;
+        grid-template-columns: 1fr;
+      }
+
+      .year-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .section-head {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .shell {
+        width: min(100% - 22px, 1180px);
+      }
+
+      .hero-caption,
+      .year-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links a {
+        padding: 7px 9px;
+      }
+
+      .hero-visual {
+        padding: 12px;
+      }
+
+      table,
+      thead,
+      tbody,
+      tr,
+      th,
+      td {
+        display: block;
+      }
+
+      thead {
+        display: none;
+      }
+
+      tr {
+        padding: 14px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      td {
+        display: flex;
+        justify-content: space-between;
+        gap: 18px;
+        padding: 9px 0;
+        border-bottom: 0;
+      }
+
+      td::before {
+        content: attr(data-label);
+        color: var(--muted);
+        font-size: 0.86rem;
+        font-weight: 900;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <nav class="shell nav" aria-label="主要導覽">
+      <a class="brand" href="#top">
+        諾貝爾生物醫學獎
+        <small>臺北市麗山高中林獻升老師</small>
+      </a>
+      <div class="nav-links" aria-label="年度快速連結">
+        <a href="#years">年度教學網頁</a>
+        <a href="#resources">資料總表</a>
+        <a href="https://www.nobelprize.org/prizes/medicine/" target="_blank" rel="noopener">Nobel Prize</a>
+      </div>
+    </nav>
+  </div>
+
+  <header id="top">
+    <div class="shell hero">
+      <div>
+        <div class="eyebrow">Nobel Prize in Physiology or Medicine</div>
+        <h1>諾貝爾生物醫學獎</h1>
+        <p class="producer">製作者：臺北市麗山高中林獻升老師</p>
+        <p class="intro">本頁集合 2020-2025 年諾貝爾生理學或醫學獎教學資料，依年度整理成可快速瀏覽的入口。每個年度皆可另開分頁進入既有公開教學網頁，也可連結至雲端資料夾取得學習單、資訊圖、簡報與評量素材。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#years">瀏覽年度網頁</a>
+          <a class="button secondary" href="../諾貝爾生醫獎.pdf" target="_blank" rel="noopener">開啟整理 PDF</a>
+        </div>
+      </div>
+
+      <aside class="hero-visual" aria-label="首頁主視覺">
+        <figure class="nobel-photo">
+          <img src="NobelPrize.jpeg" alt="諾貝爾獎相關圖片">
+        </figure>
+        <div class="hero-caption">
+          <div class="stat">
+            <b>6</b>
+            <span>年度主題</span>
+          </div>
+          <div class="stat">
+            <b>2020</b>
+            <span>起始年度</span>
+          </div>
+          <div class="stat">
+            <b>2025</b>
+            <span>最新整理</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <main>
+    <section class="shell" id="years" aria-labelledby="years-title">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Teaching Web Pages</div>
+          <h2 id="years-title">年度教學網頁</h2>
+        </div>
+        <p>各年度卡片會以新分頁開啟公開網頁，適合課堂投影、學生自主學習或教師備課快速取用。</p>
+      </div>
+
+      <div class="year-grid">
+        <article class="year-card" style="--accent: var(--teal);">
+          <div>
+            <h3>2025</h3>
+            <h4>免疫調節細胞</h4>
+            <p>Treg 與 FOXP3 基因，聚焦免疫耐受、免疫平衡與自體免疫疾病。</p>
+          </div>
+          <div class="card-actions">
+            <a class="mini-link featured" href="https://froglssh.github.io/2025-nobel-treg-page/" target="_blank" rel="noopener">開啟教學網頁</a>
+            <a class="mini-link" href="https://drive.google.com/drive/folders/1lUJoz54_FjnnSGUJCArmmFoBI0HYNfZJ?usp=drive_link" target="_blank" rel="noopener">雲端資料</a>
+          </div>
+        </article>
+
+        <article class="year-card" style="--accent: var(--crimson);">
+          <div>
+            <h3>2024</h3>
+            <h4>MicroRNA</h4>
+            <p>從基因調控到發育與疾病，連結中心法則、轉錄後調控與現代生醫研究。</p>
+          </div>
+          <div class="card-actions">
+            <a class="mini-link featured" href="https://froglssh.github.io/2024-nobel-microrna-page/" target="_blank" rel="noopener">開啟教學網頁</a>
+            <a class="mini-link" href="https://drive.google.com/drive/folders/169URgC91Upjvy4tbrJ75p21VISnBrL1z?usp=drive_link" target="_blank" rel="noopener">雲端資料</a>
+          </div>
+        </article>
+
+        <article class="year-card" style="--accent: var(--navy);">
+          <div>
+            <h3>2023</h3>
+            <h4>mRNA 疫苗</h4>
+            <p>以 mRNA 技術作為核心，串聯免疫學、疫苗設計、COVID-19 與生物技術應用。</p>
+          </div>
+          <div class="card-actions">
+            <a class="mini-link featured" href="https://froglssh.github.io/2023-nobel-mrna-page/" target="_blank" rel="noopener">開啟教學網頁</a>
+            <a class="mini-link" href="https://drive.google.com/drive/folders/1CwOpCvdng5yqfeiQ8vd_2Kc6FA4RXJlg?usp=drive_link" target="_blank" rel="noopener">雲端資料</a>
+          </div>
+        </article>
+
+        <article class="year-card" style="--accent: var(--violet);">
+          <div>
+            <h3>2022</h3>
+            <h4>古人類遺傳</h4>
+            <p>從尼安德塔人基因體到演化關係，整合古 DNA、分子演化與人類起源議題。</p>
+          </div>
+          <div class="card-actions">
+            <a class="mini-link featured" href="https://froglssh.github.io/2022-nobel-paleogenomics-page/" target="_blank" rel="noopener">開啟教學網頁</a>
+            <a class="mini-link" href="https://drive.google.com/drive/folders/1qf60x6B07bIXLjibYxQrQY60HjQtq5Mw?usp=drive_link" target="_blank" rel="noopener">雲端資料</a>
+          </div>
+        </article>
+
+        <article class="year-card" style="--accent: var(--gold);">
+          <div>
+            <h3>2021</h3>
+            <h4>辣椒素受體</h4>
+            <p>以 TRPV1 與感覺受器為主軸，連結神經傳導、溫度感覺與痛覺生理。</p>
+          </div>
+          <div class="card-actions">
+            <a class="mini-link featured" href="https://froglssh.github.io/2021-nobel-somatosensation-page/" target="_blank" rel="noopener">開啟教學網頁</a>
+            <a class="mini-link" href="https://drive.google.com/drive/folders/1PbI-dMWFuFIel3NiJeVcOE4BEHMzPObv?usp=drive_link" target="_blank" rel="noopener">雲端資料</a>
+          </div>
+        </article>
+
+        <article class="year-card" style="--accent: var(--moss);">
+          <div>
+            <h3>2020</h3>
+            <h4>C 型肝炎病毒</h4>
+            <p>從病毒發現到診斷與治療，搭配免疫反應、肝炎病程與公共衛生觀點。</p>
+          </div>
+          <div class="card-actions">
+            <a class="mini-link featured" href="https://froglssh.github.io/2020-nobel-hep-c-page/" target="_blank" rel="noopener">開啟教學網頁</a>
+            <a class="mini-link" href="https://drive.google.com/drive/folders/1payIBfuCcFUkaf_31B5wDbtxBjSaA4_L?usp=drive_link" target="_blank" rel="noopener">雲端資料</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="shell" id="resources" aria-labelledby="resources-title">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Resource Index</div>
+          <h2 id="resources-title">資料總表</h2>
+        </div>
+        <p>以下依據「諾貝爾生醫獎.pdf」整理，保留公開網頁與雲端資料兩種入口。</p>
+      </div>
+
+      <div class="resource-panel">
+        <table>
+          <thead>
+            <tr>
+              <th>年份</th>
+              <th>主題</th>
+              <th>公開教學網頁</th>
+              <th>雲端資料</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="年份"><span class="year-tag">2025</span></td>
+              <td data-label="主題">免疫調節細胞</td>
+              <td data-label="公開教學網頁"><a class="mini-link featured" href="https://froglssh.github.io/2025-nobel-treg-page/" target="_blank" rel="noopener">新分頁開啟</a></td>
+              <td data-label="雲端資料"><a class="mini-link" href="https://drive.google.com/drive/folders/1lUJoz54_FjnnSGUJCArmmFoBI0HYNfZJ?usp=drive_link" target="_blank" rel="noopener">Google Drive</a></td>
+            </tr>
+            <tr>
+              <td data-label="年份"><span class="year-tag">2024</span></td>
+              <td data-label="主題">MicroRNA</td>
+              <td data-label="公開教學網頁"><a class="mini-link featured" href="https://froglssh.github.io/2024-nobel-microrna-page/" target="_blank" rel="noopener">新分頁開啟</a></td>
+              <td data-label="雲端資料"><a class="mini-link" href="https://drive.google.com/drive/folders/169URgC91Upjvy4tbrJ75p21VISnBrL1z?usp=drive_link" target="_blank" rel="noopener">Google Drive</a></td>
+            </tr>
+            <tr>
+              <td data-label="年份"><span class="year-tag">2023</span></td>
+              <td data-label="主題">mRNA 疫苗</td>
+              <td data-label="公開教學網頁"><a class="mini-link featured" href="https://froglssh.github.io/2023-nobel-mrna-page/" target="_blank" rel="noopener">新分頁開啟</a></td>
+              <td data-label="雲端資料"><a class="mini-link" href="https://drive.google.com/drive/folders/1CwOpCvdng5yqfeiQ8vd_2Kc6FA4RXJlg?usp=drive_link" target="_blank" rel="noopener">Google Drive</a></td>
+            </tr>
+            <tr>
+              <td data-label="年份"><span class="year-tag">2022</span></td>
+              <td data-label="主題">古人類遺傳</td>
+              <td data-label="公開教學網頁"><a class="mini-link featured" href="https://froglssh.github.io/2022-nobel-paleogenomics-page/" target="_blank" rel="noopener">新分頁開啟</a></td>
+              <td data-label="雲端資料"><a class="mini-link" href="https://drive.google.com/drive/folders/1qf60x6B07bIXLjibYxQrQY60HjQtq5Mw?usp=drive_link" target="_blank" rel="noopener">Google Drive</a></td>
+            </tr>
+            <tr>
+              <td data-label="年份"><span class="year-tag">2021</span></td>
+              <td data-label="主題">辣椒素受體</td>
+              <td data-label="公開教學網頁"><a class="mini-link featured" href="https://froglssh.github.io/2021-nobel-somatosensation-page/" target="_blank" rel="noopener">新分頁開啟</a></td>
+              <td data-label="雲端資料"><a class="mini-link" href="https://drive.google.com/drive/folders/1PbI-dMWFuFIel3NiJeVcOE4BEHMzPObv?usp=drive_link" target="_blank" rel="noopener">Google Drive</a></td>
+            </tr>
+            <tr>
+              <td data-label="年份"><span class="year-tag">2020</span></td>
+              <td data-label="主題">C 型肝炎病毒</td>
+              <td data-label="公開教學網頁"><a class="mini-link featured" href="https://froglssh.github.io/2020-nobel-hep-c-page/" target="_blank" rel="noopener">新分頁開啟</a></td>
+              <td data-label="雲端資料"><a class="mini-link" href="https://drive.google.com/drive/folders/1payIBfuCcFUkaf_31B5wDbtxBjSaA4_L?usp=drive_link" target="_blank" rel="noopener">Google Drive</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell">諾貝爾生物醫學獎教學資料｜臺北市麗山高中林獻升老師製作</div>
+  </footer>
+</body>
+</html>
