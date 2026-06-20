@@ -92,11 +92,24 @@
     }
 
     .nav {
+      position: relative;
       min-height: 66px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 18px;
+    }
+
+    .nav-center-title {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 1.5rem;
+      font-weight: 900;
+      color: var(--navy);
+      font-family: "Noto Serif TC", serif;
+      letter-spacing: 2px;
+      white-space: nowrap;
     }
 
     .brand {
@@ -455,6 +468,10 @@
         padding: 14px 0;
       }
 
+      .nav-center-title {
+        display: none;
+      }
+
       .nav-links {
         justify-content: flex-start;
       }
@@ -534,6 +551,7 @@
         諾貝爾生物醫學獎
         <small>臺北市麗山高中林獻升老師</small>
       </a>
+      <div class="nav-center-title">翰林生物</div>
       <div class="nav-links" aria-label="年度快速連結">
         <a href="#years">年度教學網頁</a>
         <a href="#resources">資料總表</a>
