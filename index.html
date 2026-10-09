@@ -17,6 +17,7 @@
       --crimson: #a5383b;
       --moss: #556b2f;
       --violet: #5b4b8a;
+      --azure: #1d4ed8;
       --shadow: 0 22px 60px rgba(23, 32, 51, 0.16);
     }
 
@@ -353,6 +354,23 @@
       background: var(--accent);
     }
 
+    .year-card.latest {
+      grid-column: 1 / -1;
+      min-height: 220px;
+    }
+
+    .new-badge {
+      display: inline-block;
+      margin-left: 10px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      color: white;
+      background: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 900;
+      vertical-align: middle;
+    }
+
     .year-card h3 {
       margin: 0 0 6px;
       color: var(--accent);
@@ -566,7 +584,7 @@
         <div class="eyebrow">Nobel Prize in Physiology or Medicine</div>
         <h1>諾貝爾生物醫學獎</h1>
         <p class="producer">製作者：臺北市麗山高中林獻升老師</p>
-        <p class="intro">本頁集合 2020-2025 年諾貝爾生理學或醫學獎教學資料，依年度整理成可快速瀏覽的入口。每個年度皆可另開分頁進入既有公開教學網頁，也可連結至雲端資料夾取得學習單、資訊圖、簡報與評量素材。</p>
+        <p class="intro">本頁集合 2020-2026 年諾貝爾生理學或醫學獎教學資料，依年度整理成可快速瀏覽的入口。每個年度皆可另開分頁進入既有公開教學網頁，也可連結至雲端資料夾取得學習單、資訊圖、簡報與評量素材。</p>
         <div class="hero-actions">
           <a class="button primary" href="#years">瀏覽年度網頁</a>
           <a class="button secondary" href="https://drive.google.com/file/d/1efL8mn2TM7W2sG7jAECwHE5Gyi4g8fL7/view?usp=drive_link" target="_blank" rel="noopener">開啟整理 PDF</a>
@@ -579,7 +597,7 @@
         </figure>
         <div class="hero-caption">
           <div class="stat">
-            <b>6</b>
+            <b>7</b>
             <span>年度主題</span>
           </div>
           <div class="stat">
@@ -587,7 +605,7 @@
             <span>起始年度</span>
           </div>
           <div class="stat">
-            <b>2025</b>
+            <b>2026</b>
             <span>最新整理</span>
           </div>
         </div>
@@ -606,6 +624,18 @@
       </div>
 
       <div class="year-grid">
+        <article class="year-card latest" style="--accent: var(--azure);">
+          <div>
+            <h3>2026<span class="new-badge">NEW</span></h3>
+            <h4>光遺傳學</h4>
+            <p>從萊茵衣藻的通道視紫紅質到神經元的光控開關，連結閘控通道、膜電位與動作電位、啟動子與病毒載體，以及「相關與因果」的科學推論。</p>
+          </div>
+          <div class="card-actions">
+            <a class="mini-link featured" href="https://froglssh.github.io/2026-nobel-optogenetics-page/" target="_blank" rel="noopener">開啟教學網頁</a>
+            <a class="mini-link" href="https://drive.google.com/drive/folders/1Pw2tY4Iwqd1Nsp7xiFZjnmTsOgvWEHAH?usp=sharing" target="_blank" rel="noopener">雲端資料</a>
+          </div>
+        </article>
+
         <article class="year-card" style="--accent: var(--teal);">
           <div>
             <h3>2025</h3>
@@ -686,7 +716,7 @@
           <div class="eyebrow">Resource Index</div>
           <h2 id="resources-title">資料總表</h2>
         </div>
-        <p>以下依據「諾貝爾生醫獎.pdf」整理，保留公開網頁與雲端資料兩種入口。</p>
+        <p>以下依據「諾貝爾生醫獎」資料表整理，保留公開網頁與雲端資料兩種入口。</p>
       </div>
 
       <div class="resource-panel">
@@ -700,6 +730,12 @@
             </tr>
           </thead>
           <tbody>
+            <tr>
+              <td data-label="年份"><span class="year-tag">2026</span></td>
+              <td data-label="主題">光遺傳學</td>
+              <td data-label="公開教學網頁"><a class="mini-link featured" href="https://froglssh.github.io/2026-nobel-optogenetics-page/" target="_blank" rel="noopener">新分頁開啟</a></td>
+              <td data-label="雲端資料"><a class="mini-link" href="https://drive.google.com/drive/folders/1Pw2tY4Iwqd1Nsp7xiFZjnmTsOgvWEHAH?usp=sharing" target="_blank" rel="noopener">Google Drive</a></td>
+            </tr>
             <tr>
               <td data-label="年份"><span class="year-tag">2025</span></td>
               <td data-label="主題">免疫調節細胞</td>
